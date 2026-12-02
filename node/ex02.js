@@ -1,7 +1,19 @@
-function calcularMedia(nota1, nota2, nota3) {
-    let media = ((nota1 + nota2 + nota3)/3).toFixed(1)
-
-    console.log('media do aluno: ' + media)
+function calcularMedia (n1, n2, n3) {
+    let valorMedia = (n1 + n2 + n3)/3
+    return valorMedia
 }
 
-calcularMedia(4,7,9)   
+function verificarMedia (media) {
+
+    if (media >= 7) {
+        return "aprovado!"
+    } else if (media >= 5) {
+        return "recuperação!"
+    } else {
+        return "reprovado!"
+    }
+}
+
+let media = calcularMedia(6,7,8)
+
+console.log(verificarMedia(media))
